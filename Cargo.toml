@@ -1,6 +1,6 @@
 [package]
 name = "mdbook-treesitter"
-version = "1.1.0"
+version = "1.2.0"
 description = "mdBook preprocessor to add tree-sitter highlighting support"
 homepage = "https://github.com/Corpauration/mdbook-treesitter"
 repository = "https://github.com/Corpauration/mdbook-treesitter"
